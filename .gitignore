@@ -1,0 +1,20 @@
+# Dependencies & build (anywhere in repo)
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js
+.next/
+out/
+
+# Env & local
+.env
+.env*.local
+
+# Vercel CLI link state (optional to commit; usually ignored)
+.vercel
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,75 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Press Start 2P", system-ui, sans-serif;
+  background: #0d0d12;
+  color: #e8e6f2;
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 1.25rem 2rem;
+  text-align: center;
+  gap: 2.5rem;
+}
+
+.tagline {
+  margin: 0;
+  max-width: 22rem;
+  font-size: 0.65rem;
+  line-height: 1.8;
+  font-weight: 400;
+  text-shadow: 0 0 12px rgba(200, 160, 255, 0.35);
+}
+
+@media (min-width: 480px) {
+  .tagline {
+    max-width: none;
+    font-size: 0.75rem;
+  }
+}
+
+.upload-btn {
+  font-family: inherit;
+  font-size: 0.55rem;
+  padding: 1rem 1.25rem;
+  border: 3px solid #7c5cbf;
+  background: linear-gradient(180deg, #2a2240 0%, #1a1528 100%);
+  color: #f0e8ff;
+  cursor: pointer;
+  box-shadow:
+    0 0 0 2px #0d0d12,
+    4px 4px 0 #120e1c;
+  transition:
+    transform 0.08s ease,
+    box-shadow 0.08s ease;
+}
+
+.upload-btn:hover {
+  border-color: #a78bfa;
+  color: #fff;
+}
+
+.upload-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow:
+    0 0 0 2px #0d0d12,
+    2px 2px 0 #120e1c;
+}
+
+.upload-btn:focus-visible {
+  outline: 2px solid #c4b5fd;
+  outline-offset: 4px;
+}
